@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "date": "2026-12-02",
+  "title": "Fin 原稿风格 · 人才盘点新版",
+  "sha256": {
+    "index.html": "cc0a566f2b8345b4ef665c5f84d6aedb95665a77cc28841e5e9f72af9675aa3c",
+    "review.html": "45f4b6c9b152fc6ffb198956daff4d758b9ca545b889adf9d209812cc623fe97",
+    "performance.html": "33032c66f35cc02282b41a7a08078c8b33eda24d9d203a9c653d2ca17ac60c68",
+    "fin-deck.js": "1daf8df4c11d749be466443b9bb5df7896ef1cd3b33817b959b0ac19f609c522",
+    "narration-sync.js": "11155197cd191f88758223dd781714e3015e540c731b677b4e36b287758fa899",
+    "version-nav.js": "fa461e9028b258075ba25756b119204ab38c77f22bffad1711fe30bf1333994e",
+    "talent-deck.css": "97fcc1fff007afd2d01b709fa420d23ec3a5754db23f34b5db402269cea05db6",
+    "fin-deck.css": "0fed867c969060ea2a921bbec941ca9f20bd38d5b039ebef25fb7a4447bbb5bb",
+    "version-nav.css": "d26421e7159f7ee1098c78ee9c167dd07fd456112f9063e16139c47464f5ba10",
+    "audio-chapters.json": "adbe8f725e53e95a20e3bb82640d915efc9c1eb44184a06fc9ded31dc6a80125"
+  }
+}

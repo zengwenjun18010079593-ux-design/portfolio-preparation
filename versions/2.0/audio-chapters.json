@@ -1,0 +1,194 @@
+{
+  "fin-agent": {
+    "audio": "assets/f8f9220905f74c850137.m4a",
+    "sha256": "f8f9220905f74c850137f11d28251226c0d9cb7e88185e166c5b8fc0905c91b6",
+    "duration": 398.293333,
+    "chapters": [
+      {
+        "page": 0,
+        "seconds": 0.0
+      },
+      {
+        "page": 1,
+        "seconds": 13.134
+      },
+      {
+        "page": 2,
+        "seconds": 48.211
+      },
+      {
+        "page": 3,
+        "seconds": 79.671
+      },
+      {
+        "page": 4,
+        "seconds": 116.785
+      },
+      {
+        "page": 5,
+        "seconds": 156.95
+      },
+      {
+        "page": 6,
+        "seconds": 193.829
+      },
+      {
+        "page": 7,
+        "seconds": 233.759
+      },
+      {
+        "page": 8,
+        "seconds": 272.751
+      },
+      {
+        "page": 9,
+        "seconds": 318.314
+      },
+      {
+        "page": 10,
+        "seconds": 357.412
+      }
+    ]
+  },
+  "performance": {
+    "audio": "assets/36c524dbacd383fdcaa7.m4a",
+    "sha256": "36c524dbacd383fdcaa7d5accf631da8b950c817159385bc64ea200c85240982",
+    "duration": 464.682667,
+    "chapters": [
+      {
+        "page": 0,
+        "seconds": 0.0
+      },
+      {
+        "page": 1,
+        "seconds": 13.134
+      },
+      {
+        "page": 2,
+        "seconds": 54.707
+      },
+      {
+        "page": 3,
+        "seconds": 97.154
+      },
+      {
+        "page": 4,
+        "seconds": 136.156
+      },
+      {
+        "page": 5,
+        "seconds": 171.393
+      },
+      {
+        "page": 6,
+        "seconds": 208.507
+      },
+      {
+        "page": 7,
+        "seconds": 242.09
+      },
+      {
+        "page": 8,
+        "seconds": 277.551
+      },
+      {
+        "page": 9,
+        "seconds": 312.787
+      },
+      {
+        "page": 10,
+        "seconds": 349.901
+      },
+      {
+        "page": 11,
+        "seconds": 389.277
+      },
+      {
+        "page": 12,
+        "seconds": 427.564
+      }
+    ]
+  },
+  "systems": {
+    "audio": "assets/d4b0e79bc545144a8316.m4a",
+    "sha256": "d4b0e79bc545144a8316ed97cc45f824be3d73bd31fb92d6e5ad1066fb61fba4",
+    "duration": 314.965333,
+    "chapters": [
+      {
+        "page": 0,
+        "seconds": 0.0
+      },
+      {
+        "page": 1,
+        "seconds": 13.134
+      },
+      {
+        "page": 2,
+        "seconds": 55.167
+      },
+      {
+        "page": 3,
+        "seconds": 92.046
+      },
+      {
+        "page": 4,
+        "seconds": 131.987
+      },
+      {
+        "page": 5,
+        "seconds": 164.631
+      },
+      {
+        "page": 6,
+        "seconds": 202.215
+      },
+      {
+        "page": 7,
+        "seconds": 239.798
+      },
+      {
+        "page": 8,
+        "seconds": 275.739
+      }
+    ]
+  },
+  "talent": {
+    "audio": "assets/bb7e8e474afae4a20d24.m4a",
+    "sha256": "bb7e8e474afae4a20d248e2034fd924e28eda861f337cb13a2ed86ea68aea4e0",
+    "duration": 279.296,
+    "chapters": [
+      {
+        "page": 0,
+        "seconds": 0.0
+      },
+      {
+        "page": 1,
+        "seconds": 12.665
+      },
+      {
+        "page": 2,
+        "seconds": 49.533
+      },
+      {
+        "page": 3,
+        "seconds": 88.055
+      },
+      {
+        "page": 4,
+        "seconds": 126.108
+      },
+      {
+        "page": 5,
+        "seconds": 163.222
+      },
+      {
+        "page": 6,
+        "seconds": 201.755
+      },
+      {
+        "page": 7,
+        "seconds": 240.511
+      }
+    ]
+  }
+}

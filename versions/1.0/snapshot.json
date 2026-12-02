@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "date": "2026-12-02",
+  "title": "原精简稿 · 内容基线",
+  "sha256": {
+    "index.html": "3736af4ce33d457b9cc5825ff7ed17e1551087dbb07c2ba3de3101892ff656d5",
+    "review.html": "e35137e08fc56e654459c58e0dce89ccab66cf2fd98f648966e3e08bc31c8c96",
+    "performance.html": "240a8191936ec90045050820d5e0705165138f9c762f91723c3d162d19a94db5",
+    "narration-sync.js": "11155197cd191f88758223dd781714e3015e540c731b677b4e36b287758fa899",
+    "version-nav.js": "fa461e9028b258075ba25756b119204ab38c77f22bffad1711fe30bf1333994e",
+    "version-nav.css": "d26421e7159f7ee1098c78ee9c167dd07fd456112f9063e16139c47464f5ba10",
+    "audio-chapters.json": "a6cd4e7c5ed278115e8c9ee139cc70fc98511cf08074a9d999d2c48cfad8d713"
+  }
+}
