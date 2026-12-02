@@ -1,0 +1,29 @@
+name: 材料修改建议
+description: 针对具体项目、章节或页码提出建议
+title: "[材料反馈] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 页面链接与版本
+      placeholder: 粘贴章节链接，并注明页面显示的版本
+    validations:
+      required: true
+  - type: dropdown
+    id: project
+    attributes:
+      label: 项目或范围
+      options:
+        - 整体主线
+        - Fin Agent
+        - 绩效管理
+        - 组件工程化
+        - 人才与组织盘点
+        - 其他
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 哪里不清楚，建议怎样修改
+      description: 尽量给出章节、页码、具体问题与理由。
+    validations:
+      required: true
